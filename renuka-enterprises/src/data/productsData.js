@@ -37,7 +37,7 @@ export const HERO_METRICS = [
   {
     value: "Tier-1",
     label: "Pharma & Tech Partner",
-    sub: "Viatris • Lupin • Ajanta • Harman"
+    sub: "Lupin • Ajanta • Harman"
   },
   {
     value: "±0.005mm",
